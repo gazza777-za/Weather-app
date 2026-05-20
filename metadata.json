@@ -1,0 +1,6 @@
+{
+  "name": "Daily Weather",
+  "description": "Premium Material 3 weather tracker with hourly predictions, 10-day forecasts, severe alerts, AI briefs, and historical weather archives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
